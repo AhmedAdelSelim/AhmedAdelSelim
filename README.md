@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ahmed Sleem
 
-<!--
-**AhmedAdelSelim/AhmedAdelSelim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tech lead, 7+ years in backend and distributed systems. Go, Java/Kotlin, Node.js, Python.
 
-Here are some ideas to get you started:
+I build APIs and services that stay predictable under load: message queues, caching layers, gRPC between services, and the operational work that keeps them running.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected projects**
+
+- [instabug_chat_app](https://github.com/AhmedAdelSelim/instabug_chat_app) - Rails chat backend with RabbitMQ queuing, Elasticsearch search and Redis caching, containerized end to end.
+- [transaction-manager](https://github.com/AhmedAdelSelim/transaction-manager) - transaction processing platform: HTTP gateway and a gRPC service over PostgreSQL.
+- [task-manager](https://github.com/AhmedAdelSelim/task-manager) - full-stack task manager with realtime WebSocket updates.
+- [tinyUrl](https://github.com/AhmedAdelSelim/tinyUrl) - URL shortener with Redis caching, MongoDB and click tracking.
+- [inventory_managment](https://github.com/AhmedAdelSelim/inventory_managment) - NestJS inventory API with audit logging and Swagger docs.
+- [pizzaAzez](https://github.com/AhmedAdelSelim/pizzaAzez) - React Native and Fastify ordering app on Supabase.
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-adel-sleem/)
